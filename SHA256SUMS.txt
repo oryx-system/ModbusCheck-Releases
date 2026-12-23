@@ -1,1 +1,1 @@
-dd63d97fba5b375dc942ad270b5043f57cfd61f6e6e2df9f43a08a40b281d185  ModbusCheck-0.2.0-rc.11-Setup-win-x64.exe
+6c302b2b6c10089a479b93fc58d107ec410995b4defe6d31576beb03f2c43b77  ModbusCheck-0.2.0-Setup-win-x64.exe
